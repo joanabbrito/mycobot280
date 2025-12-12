@@ -29,6 +29,8 @@ if __name__ == '__main__':
     while time.time() - start < 30:
         # Let the robot reach this position quickly
         mc.send_angles([-1.49, 115, -150, 30, -33.42, 137.9], 80)
+        angles = mc.get_angles()
+        print("Current angles: ", angles)
         # Set the color of the light to [0,0,50]
         mc.set_color(0, 0, 50)
         time.sleep(0.7)
